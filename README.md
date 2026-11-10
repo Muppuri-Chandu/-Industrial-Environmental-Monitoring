@@ -468,11 +468,17 @@ Temp: 37.05°C @07/05/2026    03:24:06 -OVER TEMP!
 Temp: 36.70°C @07/05/2026    03:24:07 -OVER TEMP!
 
 Configuration events (message text from the firmware):
+
  ***Main Menu Mode Activated***
+ 
  ***Time Editing Mode Activated***
+ 
  ***Exit From Time Editing Mode***
+ 
  ***Threshold Temp Editing Mode Activated***
+ 
  ***Exit From Threshold Temp Editing Mode***
+ 
  ***Exit From Editing Mode***
 
 <img width="1536" height="1024" alt="LPC2148 UART Serial Monitor Infographic" src="https://github.com/user-attachments/assets/74e06853-0506-4c26-bb6e-476e96ead327" />
