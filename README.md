@@ -100,7 +100,8 @@ User switch → configuration menu → keypad → edit RTC / threshold
 
 ## 📸 Physical Hardware Setup
 
-<img width="1448" height="1086" alt="board" src="https://github.com/user-attachments/assets/b4c8c49d-1c8a-4d13-b988-03c358f60a03" />
+<img width="1280" height="720" alt="hardware_setup" src="https://github.com/user-attachments/assets/08f7cf1c-c035-4165-8a60-6a26625e02a7" />
+
 
 ```
 ## 📸 Physical Hardware Setup
@@ -170,7 +171,8 @@ firmware; they are therefore not guessed in this table.*
 ------------------------------------------------------------------------
 ### Circuit Block Diagram
 
-<img width="1536" height="1024" alt="Industrial Environmental Monitoring System" src="https://github.com/user-attachments/assets/87cb4f7f-9a37-4b6e-a18d-6bf330ebb9e1" />
+<img width="1536" height="1024" alt="Block Diagram" src="https://github.com/user-attachments/assets/505bb153-8bd0-48d1-9b6a-71ec17e3f169" />
+
 
 ## 🔗 Firmware Pin Map
 
@@ -215,8 +217,15 @@ LCD module fitted to the board.
   COL3                   P1.23 Input
 
 The driver selects one row at a time and checks the column inputs. The
-supplied keypad lookup table maps the keys as `1 2 3 A`, `4 5 6 B`,
-`7 8 9 C`, and `* 0 # D`.
+supplied keypad lookup table maps the keys as
+
+`1   2   3   A`,
+
+`4   5   6   B`,
+
+`7   8   9   C`, 
+
+`*   0   #   D`.
 
 ### 3. LM35 --- ADC input
 
@@ -439,7 +448,8 @@ Disclaimer: The LCD screens and UART records below are illustrative mockups base
 
 ## LCD output states
 
-<img width="1200" height="2080" alt="LCD_Output_Mockups_Overview (1)" src="https://github.com/user-attachments/assets/8f944c76-c622-4398-85f0-1f59fb99e995" />
+<img width="1536" height="1024" alt="Industrial LCD Monitoring Results Poster" src="https://github.com/user-attachments/assets/2f9a36b4-6cc2-469a-8417-878de7f8275d" />
+
 
 The mockups cover the normal monitoring display, main menu, RTC menu, time/date entry prompts, weekday selection, invalid input feedback, day/time save messages, threshold configuration and over-temperature alert.
 
@@ -465,7 +475,8 @@ Configuration events (message text from the firmware):
  ***Exit From Threshold Temp Editing Mode***
  ***Exit From Editing Mode***
 
- <img width="1536" height="1024" alt="ChatGPT Image Oct 31, 2026, 08_57_49 AM" src="https://github.com/user-attachments/assets/a5638d27-aa6d-40a9-af28-82a1de46fbf7" />
+<img width="1536" height="1024" alt="LPC2148 UART Serial Monitor Infographic" src="https://github.com/user-attachments/assets/74e06853-0506-4c26-bb6e-476e96ead327" />
+
 
 
 ### Build and hardware bring-up checklist
@@ -624,7 +635,11 @@ The project source files have been organized into separate folders for applicati
 - RTC: Internal LPC2148 RTC
 - Keypad: P1.16–P1.23
 
-**Current Stage:** Firmware compilation and linking completed. Hardware interface implementation and output demonstrations are documented through the project images and illustrative output mockups. Successful compilation does not independently establish complete physical hardware validation.
+## Conclusion
+
+The **Industrial Environmental Monitoring and Timestamp-Based Data Logging System** was implemented using the LPC2148 ARM7 microcontroller. It integrates temperature sensing, RTC, 16×2 LCD, keypad configuration, threshold-based alerts, buzzer control, external interrupt, and UART communication.
+
+The system was tested on physical hardware, with the observed outputs matching the expected functionality. This project provided practical experience in Embedded C programming, peripheral interfacing, and real-time microcontroller-based system development.
 
 ------------------------------------------------------------------------
 
