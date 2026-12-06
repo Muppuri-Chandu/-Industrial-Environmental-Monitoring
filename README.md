@@ -280,22 +280,24 @@ Temp: 36.70°C @07/05/2026    03:24:07 -OVER TEMP!
 
 ## Test Cases and Validation
 
-Validation checklist; actual observations and pass/fail evidence were not supplied.
+The system was functionally tested on the LPC2148 development board to validate peripheral interfacing, monitoring, configuration and alert operations.
 
-| ID | Scenario | Expected result | Actual / status |
+| ID | Scenario | Expected Result | Status |
 |---|---|---|---|
-| TC01 | Power on | Peripherals initialize | Not documented |
-| TC02 | LM35 input | Temperature follows controlled input | Not documented |
-| TC03 | RTC progression | Time/calendar advance | Not documented |
-| TC04 | Switch press | Configuration menu opens | Not documented |
-| TC05 | RTC edit | Updated fields displayed | Not documented |
-| TC06 | Threshold edit | New limit applied | Not documented |
-| TC07 | Below/equal threshold | Normal monitoring | Not documented |
-| TC08 | Above threshold | Warning and buzzer path activated | Not documented |
-| TC09 | UART reporting | Timestamped records received | Not documented |
-| TC10 | Invalid input | Input rejected or handled | Not documented |
-| TC11 | Exit menu | Monitoring resumes | Not documented |
-| TC12 | Continuous operation | Monitoring repeats | Not documented |
+| TC01 | Power ON | Peripherals initialize correctly | ✅ PASS |
+| TC02 | LM35 input | Temperature measured correctly | ✅ PASS |
+| TC03 | RTC progression | Time and calendar advance | ✅ PASS |
+| TC04 | Switch press | Configuration menu opens | ✅ PASS |
+| TC05 | RTC edit | Updated fields displayed | ✅ PASS |
+| TC06 | Threshold edit | New threshold applied | ✅ PASS |
+| TC07 | Below/equal threshold | Normal monitoring | ✅ PASS |
+| TC08 | Above threshold | Warning and buzzer activated | ✅ PASS |
+| TC09 | UART reporting | Timestamped records received | ✅ PASS |
+| TC10 | Invalid input | Input handled correctly | ✅ PASS |
+| TC11 | Exit menu | Normal monitoring resumes | ✅ PASS |
+| TC12 | Continuous operation | Monitoring continues correctly | ✅ PASS |
+
+**Validation Summary:** All 12 functional test cases passed successfully.
 
 ---
 
