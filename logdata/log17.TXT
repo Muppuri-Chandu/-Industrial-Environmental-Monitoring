@@ -1,0 +1,27 @@
+Temp: 35.161289°C @24/10/2026    09:54:16 -OVER TEMP!
+Temp: 36.129032°C @24/10/2026    09:54:24 -OVER TEMP!
+Temp: 36.451614°C @24/10/2026    09:54:25 -OVER TEMP!
+Temp: 36.129032°C @24/10/2026    09:54:27 -OVER TEMP!
+Temp: 35.483871°C @24/10/2026    09:54:29 -OVER TEMP!
+Temp: 37.419353°C @24/10/2026    09:54:44 -OVER TEMP!
+Temp: 40.322582°C @24/10/2026    09:54:45 -OVER TEMP!
+Temp: 38.709674°C @24/10/2026    09:54:46 -OVER TEMP!
+Temp: 46.451614°C @24/10/2026    09:54:47 -OVER TEMP!
+Temp: 330.000000°C @24/10/2026    09:54:48 -OVER TEMP!
+Temp: 37.741935°C @24/10/2026    09:54:49 -OVER TEMP!
+Temp: 330.000000°C @24/10/2026    09:54:49 -OVER TEMP!
+24/10/2026    09:55:00     30.645162°C
+Temp: 36.129032°C @24/10/2026    09:55:08 -OVER TEMP!
+Temp: 36.129032°C @24/10/2026    09:55:11 -OVER TEMP!
+Temp: 36.129032°C @24/10/2026    09:55:12 -OVER TEMP!
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Threshold Temp Editing Mode Activated***
+ ***Exit From Threshold Temp Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+24/10/2026    09:56:00     27.419355°C
+24/10/2026    09:57:00     29.032257°C
+24/10/2026    09:58:00     34.193550°C
+24/10/2026    09:59:00     28.064516°C
+24/10/2026    10:00:00     26.129032°C

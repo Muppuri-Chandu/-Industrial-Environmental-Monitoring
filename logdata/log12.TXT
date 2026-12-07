@@ -1,0 +1,20 @@
+15/10/2026    18:54:01     26.129032°C
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+*** Entered to Editing Mode ***
+*** Entered to Editing Mode ***
+ ***Time Editing Mode Activated***
+ ***Exit From Time Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Threshold Temp Editing Mode Activated***
+ ***Exit From Threshold Temp Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+24/10/2026    08:49:01     28.064516°C
+Temp: 30.322582°C @24/10/2026    08:49:34 -OVER TEMP!
+24/10/2026    08:50:01     26.129032°C
+24/10/2026    08:51:01     27.741935°C
+24/10/2026    08:52:01     27.741935°C

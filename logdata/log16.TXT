@@ -1,0 +1,15 @@
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+*** Entered to Editing Mode ***
+*** Entered to Editing Mode ***
+*** Entered to Editing Mode ***
+ ***Time Editing Mode Activated***
+ ***Exit From Time Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+Temp: 27.419355°C @24/10/2026    09:48:51 -OVER TEMP!
+24/10/2026    09:49:01     24.516128°C
+24/10/2026    09:50:01     27.419355°C
+Temp: 26.774194°C @24/10/2026    09:50:50 -OVER TEMP!
+24/10/2026    09:51:01     32.903228°C
+Temp: 30.322582°C @24/10/2026    09:51:50 -OVER TEMP!

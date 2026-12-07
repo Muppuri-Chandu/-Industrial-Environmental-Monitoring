@@ -1,0 +1,29 @@
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Threshold Temp Editing Mode Activated***
+ ***Exit From Threshold Temp Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+Temp: 34.516128°C @15/10/2026    18:53:04 -OVER TEMP!
+Temp: 31.290323°C @15/10/2026    18:53:07 -OVER TEMP!
+Temp: 33.870967°C @15/10/2026    18:53:09 -OVER TEMP!
+Temp: 34.516128°C @15/10/2026    18:53:10 -OVER TEMP!
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Threshold Temp Editing Mode Activated***
+ ***Exit From Threshold Temp Editing Mode***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+ ***Main Menu Mode Activated***
+*** Entered to Editing Mode ***
+ ***Exit From Editing Mode***
+15/10/2026    18:54:00     31.935483°C
+15/10/2026    18:53:00     32.580642°C
+15/10/2026    18:54:00     30.967742°C
+15/10/2026    18:55:00     31.290323°C
+15/10/2026    18:56:00     29.354837°C
+15/10/2026    18:57:00     30.000001°C
+15/10/2026    18:58:00     29.354837°C
